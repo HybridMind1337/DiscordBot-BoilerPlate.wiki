@@ -1,0 +1,1 @@
+[MIT], © 2023 HybridMind
